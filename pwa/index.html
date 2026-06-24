@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dark and Darker 配装计算器</title>
+    <meta name="theme-color" content="#101114" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">Dark and Darker Build Lab</p>
+          <h1>配装数值计算器</h1>
+        </div>
+        <div class="top-actions">
+          <button id="resetBuild" class="ghost-button" type="button">重置</button>
+          <button id="copyBuild" class="primary-button" type="button">复制配置</button>
+        </div>
+      </header>
+
+      <section class="toolbar" aria-label="职业与数据版本">
+        <label>
+          <span>职业</span>
+          <select id="classSelect"></select>
+        </label>
+        <label>
+          <span>配置名</span>
+          <input id="buildName" type="text" value="Arena kit" />
+        </label>
+        <button id="refreshEquipment" class="ghost-button" type="button">刷新装备库</button>
+        <div class="version" id="dataVersion"></div>
+      </section>
+
+      <section class="quick-stats" aria-label="实时属性变化">
+        <div id="quickStats" class="quick-grid"></div>
+      </section>
+
+      <section class="layout">
+        <aside class="panel inputs-panel">
+          <div class="panel-head">
+            <h2>装备与词条</h2>
+            <button id="addSlot" type="button" title="添加装备槽">+</button>
+          </div>
+          <div id="slots" class="slot-list"></div>
+          <details class="import-box">
+            <summary>导入 / 导出 JSON</summary>
+            <textarea id="importText" spellcheck="false" placeholder="粘贴复制出的配置 JSON"></textarea>
+            <div class="inline-actions">
+              <button id="importBuild" type="button">导入</button>
+              <button id="exportBuild" type="button">导出到文本框</button>
+            </div>
+          </details>
+        </aside>
+
+        <section class="results">
+          <section class="panel">
+            <div class="panel-head">
+              <h2>总览</h2>
+              <span id="classBadge" class="badge"></span>
+            </div>
+            <div id="summaryGrid" class="summary-grid"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h2>七维属性</h2>
+              <span class="hint">含 all attributes</span>
+            </div>
+            <div id="attributeGrid" class="attribute-grid"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h2>当前穿戴</h2>
+              <span class="hint">装备基础属性 + 手动词条</span>
+            </div>
+            <div id="equipmentSummary" class="wear-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h2>数值来源</h2>
+              <span class="hint">只显示非零提升</span>
+            </div>
+            <div id="sourceSummary" class="source-list"></div>
+          </section>
+
+          <section class="panel">
+            <div class="panel-head">
+              <h2>伤害模拟</h2>
+              <select id="damageType">
+                <option value="physical">物理</option>
+                <option value="magical">魔法</option>
+              </select>
+            </div>
+            <div class="damage-grid">
+              <label><span>基础伤害</span><input id="baseDamage" type="number" step="0.1" value="30" /></label>
+              <label><span>装备武器/魔法伤害</span><input id="gearDamage" type="number" step="0.1" value="0" /></label>
+              <label><span>额外伤害</span><input id="additionalDamage" type="number" step="0.1" value="0" /></label>
+              <label><span>真实伤害</span><input id="trueDamage" type="number" step="0.1" value="0" /></label>
+              <label><span>目标减伤 %</span><input id="targetDr" type="number" step="0.1" value="20" /></label>
+              <label><span>穿透 %</span><input id="penetration" type="number" step="0.1" value="0" /></label>
+              <label><span>命中部位加成 %</span><input id="hitBonus" type="number" step="0.1" value="0" /></label>
+              <label><span>技能缩放 %</span><input id="scaling" type="number" step="1" value="100" /></label>
+            </div>
+            <div id="damageResult" class="damage-result"></div>
+          </section>
+        </section>
+      </section>
+    </main>
+
+    <template id="slotTemplate">
+      <article class="slot-card">
+        <div class="slot-title">
+          <input class="slot-name" type="text" />
+          <select class="slot-type" title="槽位类型"></select>
+          <button class="remove-slot" type="button" title="删除装备槽">×</button>
+        </div>
+        <div class="library-picker">
+          <label>
+            <span>装备</span>
+            <select class="item-select"></select>
+          </label>
+          <label>
+            <span>稀有度</span>
+            <select class="item-rarity"></select>
+          </label>
+        </div>
+        <div class="item-preview"></div>
+        <details class="manual-box">
+          <summary>手动补随机词条</summary>
+          <div class="stat-editor"></div>
+        </details>
+      </article>
+    </template>
+
+    <script type="module" src="./src/app.js"></script>
+      <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js");
+        });
+      }
+    </script>
+  </body>
+</html>

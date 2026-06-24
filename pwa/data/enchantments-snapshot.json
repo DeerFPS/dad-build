@@ -1,0 +1,7036 @@
+{
+  "loadedAt": "2026-06-24T23:08:44.334Z",
+  "source": "Dark and Darker Wiki Data JSON",
+  "enchantGroupOrder": [
+    "Attributes",
+    "Physical Damage",
+    "Magical Damage",
+    "Neutral Damage",
+    "Reductions",
+    "Actions",
+    "Healing",
+    "Statuses",
+    "Memory",
+    "Misc"
+  ],
+  "enchantOrder": {
+    "Attributes": [
+      "Strength",
+      "Vigor",
+      "Agility",
+      "Dexterity",
+      "Will",
+      "Knowledge",
+      "Resourcefulness"
+    ],
+    "Physical Damage": [
+      "Physical Power Bonus",
+      "Physical Power",
+      "Physical Gear Weapon Damage",
+      "Physical Damage Add",
+      "Armor Penetration"
+    ],
+    "Magical Damage": [
+      "Magical Power Bonus",
+      "Magical Power",
+      "Magical Damage Add",
+      "Magical Penetration"
+    ],
+    "Neutral Damage": [
+      "Headshot Damage Modifier",
+      "Undead Race Damage Bonus",
+      "Demon Race Damage Bonus"
+    ],
+    "Reductions": [
+      "Armor Rating Add",
+      "Physical Damage Reduction",
+      "Projectile Damage Reduction",
+      "Magical Damage Reduction",
+      "Magical Resistance",
+      "Cooldown Reduction Bonus",
+      "Undead Race Damage Reduction",
+      "Demon Race Damage Reduction"
+    ],
+    "Actions": [
+      "Action Speed",
+      "Regular Interaction Speed",
+      "Magical Interaction Speed",
+      "Spell Casting Speed"
+    ],
+    "Healing": [
+      "Outgoing Physical Healing Add",
+      "Outgoing Magical Healing Add"
+    ],
+    "Statuses": [
+      "Buff Duration Bonus",
+      "Debuff Duration Bonus"
+    ],
+    "Memory": [
+      "Memory Capacity Add",
+      "Memory Capacity Bonus"
+    ],
+    "Misc": [
+      "Luck"
+    ]
+  },
+  "slotTypeOrder": [
+    "1H",
+    "1H Shield",
+    "2H Shield",
+    "2H Physical",
+    "2H Hybrid",
+    "2H Magical",
+    "Chest",
+    "Legs",
+    "Foot",
+    "Head",
+    "Hands",
+    "Cloak",
+    "Necklace",
+    "Ring"
+  ],
+  "rolls": {
+    "Action Speed": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Agility": {
+      "required_gem": "Diamond",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Armor Penetration": {
+      "required_gem": "Ruby",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        }
+      }
+    },
+    "Armor Rating Add": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        }
+      }
+    },
+    "Buff Duration Bonus": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        }
+      }
+    },
+    "Cooldown Reduction Bonus": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        }
+      }
+    },
+    "Debuff Duration Bonus": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        }
+      }
+    },
+    "Demon Race Damage Bonus": {
+      "required_gem": "Ruby",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        }
+      }
+    },
+    "Demon Race Damage Reduction": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        }
+      }
+    },
+    "Dexterity": {
+      "required_gem": "Diamond",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Headshot Damage Modifier": {
+      "required_gem": "Ruby",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        }
+      }
+    },
+    "Knowledge": {
+      "required_gem": "Diamond",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Luck": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 15,
+            "max": 30
+          },
+          "gem": {
+            "min": 15,
+            "max": 24
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 45,
+            "max": 90
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 25,
+            "max": 50
+          },
+          "gem": {
+            "min": 25,
+            "max": 40
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 75,
+            "max": 150
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 15,
+            "max": 30
+          },
+          "gem": {
+            "min": 15,
+            "max": 24
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 45,
+            "max": 90
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 15,
+            "max": 30
+          },
+          "gem": {
+            "min": 15,
+            "max": 24
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 45,
+            "max": 90
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 15,
+            "max": 30
+          },
+          "gem": {
+            "min": 15,
+            "max": 24
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 45,
+            "max": 90
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 15,
+            "max": 30
+          },
+          "gem": {
+            "min": 15,
+            "max": 24
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 45,
+            "max": 90
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 25,
+            "max": 50
+          },
+          "gem": {
+            "min": 25,
+            "max": 40
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 75,
+            "max": 150
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 15,
+            "max": 30
+          },
+          "gem": {
+            "min": 15,
+            "max": 24
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 45,
+            "max": 90
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 15,
+            "max": 30
+          },
+          "gem": {
+            "min": 15,
+            "max": 24
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 45,
+            "max": 90
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 15,
+            "max": 30
+          },
+          "gem": {
+            "min": 15,
+            "max": 24
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 45,
+            "max": 90
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 25,
+            "max": 50
+          },
+          "gem": {
+            "min": 25,
+            "max": 40
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 75,
+            "max": 150
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 25,
+            "max": 50
+          },
+          "gem": {
+            "min": 25,
+            "max": 40
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 75,
+            "max": 150
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 25,
+            "max": 50
+          },
+          "gem": {
+            "min": 25,
+            "max": 40
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 75,
+            "max": 150
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 25,
+            "max": 50
+          },
+          "gem": {
+            "min": 25,
+            "max": 40
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 75,
+            "max": 150
+          }
+        }
+      }
+    },
+    "Magical Damage Add": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Cloak": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      }
+    },
+    "Magical Damage Reduction": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        }
+      }
+    },
+    "Magical Interaction Speed": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        }
+      }
+    },
+    "Magical Penetration": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        }
+      }
+    },
+    "Magical Power Bonus": {
+      "required_gem": "Ruby",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Magical Power": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Magical Resistance": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 7,
+            "max": 15
+          },
+          "gem": {
+            "min": 7,
+            "max": 12
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 21,
+            "max": 45
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 12,
+            "max": 25
+          },
+          "gem": {
+            "min": 12,
+            "max": 20
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 36,
+            "max": 75
+          }
+        }
+      }
+    },
+    "Memory Capacity Add": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 5
+          },
+          "gem": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 15
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 5
+          },
+          "gem": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 15
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 5
+          },
+          "gem": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 15
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 5
+          },
+          "gem": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 15
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 5
+          },
+          "gem": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 15
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 5
+          },
+          "gem": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 15
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 5
+          },
+          "gem": {
+            "min": 2,
+            "max": 4
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 15
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        }
+      }
+    },
+    "Memory Capacity Bonus": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 6,
+            "max": 12.5
+          },
+          "gem": {
+            "min": 6,
+            "max": 10
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 18,
+            "max": 37.5
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 10,
+            "max": 20
+          },
+          "gem": {
+            "min": 10,
+            "max": 16
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 30,
+            "max": 60
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 6,
+            "max": 12.5
+          },
+          "gem": {
+            "min": 6,
+            "max": 10
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 18,
+            "max": 37.5
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 6,
+            "max": 12.5
+          },
+          "gem": {
+            "min": 6,
+            "max": 10
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 18,
+            "max": 37.5
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 6,
+            "max": 12.5
+          },
+          "gem": {
+            "min": 6,
+            "max": 10
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 18,
+            "max": 37.5
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 6,
+            "max": 12.5
+          },
+          "gem": {
+            "min": 6,
+            "max": 10
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 18,
+            "max": 37.5
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 10,
+            "max": 20
+          },
+          "gem": {
+            "min": 10,
+            "max": 16
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 30,
+            "max": 60
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 6,
+            "max": 12.5
+          },
+          "gem": {
+            "min": 6,
+            "max": 10
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 18,
+            "max": 37.5
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 6,
+            "max": 12.5
+          },
+          "gem": {
+            "min": 6,
+            "max": 10
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 18,
+            "max": 37.5
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 10,
+            "max": 20
+          },
+          "gem": {
+            "min": 10,
+            "max": 16
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 30,
+            "max": 60
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 10,
+            "max": 20
+          },
+          "gem": {
+            "min": 10,
+            "max": 16
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 30,
+            "max": 60
+          }
+        }
+      }
+    },
+    "Outgoing Magical Healing Add": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Cloak": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        }
+      }
+    },
+    "Outgoing Physical Healing Add": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Cloak": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        }
+      }
+    },
+    "Physical Damage Add": {
+      "required_gem": "Ruby",
+      "slots": {
+        "Cloak": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        }
+      }
+    },
+    "Physical Damage Reduction": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 0.7,
+            "max": 1.5
+          },
+          "gem": {
+            "min": 0.7,
+            "max": 1.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 2.1,
+            "max": 4.5
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1.2,
+            "max": 2.5
+          },
+          "gem": {
+            "min": 1.2,
+            "max": 2
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 3.6,
+            "max": 7.5
+          }
+        }
+      }
+    },
+    "Physical Gear Weapon Damage": {
+      "required_gem": "Ruby",
+      "slots": {
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 1
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 1,
+            "max": 3
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        }
+      }
+    },
+    "Physical Power Bonus": {
+      "required_gem": "Ruby",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Physical Power": {
+      "required_gem": "Ruby",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Projectile Damage Reduction": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1,
+            "max": 2
+          },
+          "gem": {
+            "min": 1,
+            "max": 1.6
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 6
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Regular Interaction Speed": {
+      "required_gem": "Emerald",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        }
+      }
+    },
+    "Resourcefulness": {
+      "required_gem": "Diamond",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Spell Casting Speed": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 1.5,
+            "max": 3
+          },
+          "gem": {
+            "min": 1.5,
+            "max": 2.4
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 4.5,
+            "max": 9
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 2.5,
+            "max": 5
+          },
+          "gem": {
+            "min": 2.5,
+            "max": 4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 7.5,
+            "max": 15
+          }
+        }
+      }
+    },
+    "Strength": {
+      "required_gem": "Diamond",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Undead Race Damage Bonus": {
+      "required_gem": "Ruby",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 4,
+            "max": 8
+          },
+          "gem": {
+            "min": 4,
+            "max": 6.4
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 12,
+            "max": 24
+          }
+        }
+      }
+    },
+    "Undead Race Damage Reduction": {
+      "required_gem": "Blue Sapphire",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Cloak": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Cloak_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Necklace": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "Necklace_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "1H Shield": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H Shield_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "1H": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "1H _Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "Ring": {
+          "base": {
+            "min": 2,
+            "max": 4
+          },
+          "gem": {
+            "min": 2,
+            "max": 3.2
+          }
+        },
+        "Ring_Unique": {
+          "unique_base": {
+            "min": 6,
+            "max": 12
+          }
+        },
+        "2H Hybrid": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Hybrid_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Magical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Magical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Physical": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Physical_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        },
+        "2H Shield": {
+          "base": {
+            "min": 3,
+            "max": 6
+          },
+          "gem": {
+            "min": 3,
+            "max": 4.8
+          }
+        },
+        "2H Shield_Unique": {
+          "unique_base": {
+            "min": 9,
+            "max": 18
+          }
+        }
+      }
+    },
+    "Vigor": {
+      "required_gem": "Diamond",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    },
+    "Will": {
+      "required_gem": "Diamond",
+      "slots": {
+        "Chest": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Chest_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Foot": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Foot_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Hands": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Hands_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Head": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Head_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        },
+        "Legs": {
+          "base": {
+            "min": 1,
+            "max": 3
+          },
+          "gem": {
+            "min": 1,
+            "max": 2
+          }
+        },
+        "Legs_Unique": {
+          "unique_base": {
+            "min": 3,
+            "max": 9
+          }
+        }
+      }
+    }
+  }
+}

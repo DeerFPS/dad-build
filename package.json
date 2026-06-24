@@ -1,0 +1,13 @@
+{
+  "name": "dad-build-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/formulas.test.js",
+    "update-equipment": "node scripts/update-equipment-snapshot.mjs",
+    "build:offline": "npm run update-equipment && node scripts/build-offline.mjs",
+    "build:pwa": "npm run update-equipment && node scripts/build-pwa.mjs",
+    "serve": "python3 -m http.server 5173"
+  }
+}
